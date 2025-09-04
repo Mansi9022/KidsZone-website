@@ -1,0 +1,416 @@
+/* Additional CSS for new pages */
+
+/* Page Headers */
+.page-header {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: linear-gradient(to right, var(--tertiary-color), var(--primary-color));
+    color: white;
+}
+
+.page-header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Specific Card Styles for Games and Stories */
+.card.game-card {
+    background-color: #e8f5e9; /* Light green */
+    border-left: 5px solid var(--tertiary-color);
+}
+
+.card.story-card {
+    background-color: #fce4ec; /* Light pink */
+    border-left: 5px solid #d81b60; /* Dark pink */
+}
+
+.story-cover {
+    width: 100%;
+    height: 150px;
+    background-color: #ccc; /* Placeholder for image */
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+/* Parents' Corner Page */
+.parent-info-section {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.parent-info-card {
+    background-color: #fffde7; /* Light yellow */
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.parent-info-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.parent-info-card p {
+    line-height: 1.8;
+}
+.info-card {
+    background-color: #fffde7; /* Light yellow */
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+/* Contact Info List */
+.info-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.info-card ul li {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.info-card ul li i { /* For the emoji icons */
+    font-size: 1.5em;
+    margin-right: 15px;
+    color: #007bff; /* Color for icons */
+    flex-shrink: 0; /* Prevent icons from shrinking */
+}
+/* Social Links */
+.social-links {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    justify-content: center; /* Center social icons */
+}
+
+.social-links a {
+    font-size: 2.5em; /* Size for emoji social icons */
+    color: #007bff;
+    transition: transform 0.2s ease-in-out;
+    text-decoration: none; /* Remove underline from social icons */
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+    color: #0056b3; /* Darker blue on hover */
+    text-decoration: none;
+}
+/* Contact Form */
+.contact-form {
+    background-color: #fffde7;    
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;    
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: calc(100% - 20px); /* Account for padding */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #3f3d3d;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+.contact-form button {
+    width: 50%;
+    padding: 12px;
+    font-size: 1.1em;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+    background-color: #451c9f;
+}
+
+.info-card .btn{
+    padding: 4px 4px;
+    background: #441c9c;
+    color: #fff;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+.info-card  .btn:hover{
+    background-color: #ff5100;
+}
+
+
+/* Media Queries for New Pages */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+    .parent-info-section {
+        padding: 0 1rem;
+ }
+}
+/* Specific Card Styles for Games and Stories */
+.card.game-card {
+    background-color: #e8f5e9; /* Light green */
+    border-left: 5px solid var(--tertiary-color);
+}
+
+.card.story-card {
+    background-color: #fce4ec; /* Light pink */
+    border-left: 5px solid #d81b60; /* Dark pink */
+}
+
+.story-cover img{
+    width: 100%;
+    height: 150px;
+    background-color: #ccc; /* Placeholder for image */
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+/* Parents' Corner Page */
+.parent-info-section {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.parent-info-card {
+    background-color: #fffde7; /* Light yellow */
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.parent-info-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.parent-info-card p {
+    line-height: 1.8;
+}
+
+/* Media Queries for New Pages */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+    .parent-info-section {
+        padding: 0 1rem;
+}
+}
+
+/* Universal Styles */
+:root {
+    --primary-color: #6a1b9a; /* Deep Purple */
+    --secondary-color: #ff9800; /* Bright Orange */
+    --tertiary-color: #4caf50; /* Green */
+    --background-color: #f3e5f5; /* Light Lavender */
+    --text-color: #333;
+    --card-bg-light: #fff;
+    --card-bg-dark: #6a1b9a; /* Deeper purple for some elements */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+.main-header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.main-header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--card-bg-dark));
+    color: white;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: white;
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.hero-button:hover {
+    transform: scale(1.05);
+}
+
+.hero-image img{
+    /* Placeholder for an image */
+    width: 250px;
+    height: 250px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    margin-left: 3rem;
+}
+
+/* Content Sections */
+.main-content {
+    padding: 2rem;
+}
+
+.content-section {
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.content-section h2 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card {
+    background-color: var(--card-bg-light);
+    border-radius: 20px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon img{
+    width: 80px;
+    height: 80px;
+    background-color: var(--secondary-color);
+    border-radius: 50%;
+    margin: 0 auto 1rem;    
+    /* background-color: rgba(255, 255, 255, 0.2); */
+    border-radius: 50%;
+    /* margin-left: 3rem; */
+    
+}
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.main-footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .main-nav ul {
+        margin-top: 1rem;
+        justify-content: center;
+    }
+    
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        margin: 2rem 0 0;
+ }
+}
